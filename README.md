@@ -1,14 +1,13 @@
-
 ```uv --version
+
 ```
 
-
-```import shutil
+````import shutil
 print(shutil.which("uv"))```
 
 ```pip install uv```
 
-```uv init AI_Travel_Planner```
+```uv init AI_Trip_Planner```
 
 ```uv pip list```
 
@@ -28,13 +27,19 @@ print(shutil.which("uv"))```
 ```uv venv env --python cpython-3.10.18-windows-x86_64-none```
 
 ## use this command from your virtual env
-```C:\Users\sunny\AI_Trip_Planner\env\Scripts\activate.bat```
+```C:\Users\muskan\AI_Trip_Planner\env\Scripts\activate.bat```
 
 
-```
+````
+
 streamlit run streamlit_app.py
+
 ```
 
 ```
+
 uvicorn main:app --reload --port 8000
+
+```
+
 ```
