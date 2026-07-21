@@ -2,7 +2,7 @@
 
 An agentic AI travel assistant that plans your entire trip from a single sentence. Tell it where you want to go, and it researches, reasons, and builds a complete itinerary for you — powered by LangGraph, Groq, and real-time web tools.
 
-**🚀 [Try the live app](https://your-app-name.streamlit.app)** ← replace with your actual Streamlit URL
+**🚀https://5dd7gcwjk5i87zrxyl2b5s.streamlit.app/
 
 ---
 
@@ -35,11 +35,7 @@ This isn't a static template generator — it's a LangGraph-powered agent that r
 
 ## 📸 Screenshot
 
-*(Add a screenshot here after deploying — drag an image into this README on GitHub, or save one to a `screenshots/` folder and reference it like below)*
 
-```
-![App screenshot](screenshots/demo.png)
-```
 
 ## 🚀 Run it locally
 
